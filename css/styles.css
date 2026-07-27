@@ -49,15 +49,34 @@ html, body {
 
 .logo {
   display: flex;
+  flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 8px;
   font-weight: 600;
   font-size: 14px;
+  text-align: center;
 }
 
 .logo-icon {
+  width: 30px;
+  height: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
+  border: 1px solid rgba(232, 234, 237, 1);
+  border-radius: 6px;
   color: var(--accent);
   font-size: 18px;
+}
+
+.logo-text {
+  width: 50px;
+  height: 30px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-style: italic;
 }
 
 .icon-btn {
@@ -74,6 +93,11 @@ html, body {
 .icon-btn:hover {
   background: var(--bg-hover);
   color: var(--text);
+}
+
+#btn-settings {
+  border-style: solid !important;
+  border-width: 1px !important;
 }
 
 /* Mode Tabs */
@@ -237,6 +261,24 @@ html, body {
 
 .input-area textarea:focus {
   border-color: var(--accent);
+}
+
+.clear-btn {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  flex-shrink: 0;
+}
+
+.clear-btn:hover {
+  background: var(--bg-hover);
+  color: var(--text);
 }
 
 .send-btn {

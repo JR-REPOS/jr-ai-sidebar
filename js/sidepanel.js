@@ -19,6 +19,7 @@ const $$ = (sel) => document.querySelectorAll(sel);
 const modelSelect = $("#model-select");
 const chatMessages = $("#chat-messages");
 const userInput = $("#user-input");
+const btnClearChat = $("#btn-clear-chat");
 const btnSend = $("#btn-send");
 
 const compareModelA = $("#compare-model-a");
@@ -140,6 +141,7 @@ function bindEvents() {
   });
 
   // Send single / multi / code
+  btnClearChat.addEventListener("click", clearChat);
   btnSend.addEventListener("click", handleSend);
   userInput.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && !e.shiftKey) {
@@ -172,6 +174,18 @@ function bindEvents() {
 }
 
 // ---------- Chat Logic ----------
+async function clearChat() {
+  chatHistory = [];
+  compareHistoryA = [];
+  compareHistoryB = [];
+  chatMessages.innerHTML = "";
+  compareMessagesA.innerHTML = "";
+  compareMessagesB.innerHTML = "";
+  userInput.value = "";
+  compareInput.value = "";
+  await chrome.storage.local.remove(HISTORY_KEY);
+}
+
 async function handleSend() {
   const text = userInput.value.trim();
   if (!text) return;

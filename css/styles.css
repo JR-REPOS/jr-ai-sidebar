@@ -50,14 +50,29 @@ html, body {
 .logo {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
   font-weight: 600;
   font-size: 14px;
+  text-align: center;
 }
 
 .logo-icon {
+  width: 30px;
+  height: 30px;
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
+  border: 1px solid rgba(232, 234, 237, 1);
+  border-radius: 6px;
   color: var(--accent);
   font-size: 18px;
+}
+
+.logo-text {
+  margin-left: auto;
+  margin-right: auto;
+  font-style: italic;
 }
 
 .icon-btn {

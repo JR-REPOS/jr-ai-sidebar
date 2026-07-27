@@ -76,6 +76,11 @@ html, body {
   color: var(--text);
 }
 
+#btn-settings {
+  border-style: solid !important;
+  border-width: 1px !important;
+}
+
 /* Mode Tabs */
 .mode-tabs {
   display: flex;

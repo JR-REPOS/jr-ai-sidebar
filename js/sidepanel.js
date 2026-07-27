@@ -1,3 +1,29 @@
+
+Symbols
+‎STORAGE_KEY‎
+4 ReferencesSearch
+
+‎In this file‎
+const STORAGE_KEY = "ai_providers";
+  const data = await chrome.storage.local.get(STORAGE_KEY);
+  providers = data[STORAGE_KEY] || [];
+  await chrome.storage.local.set({ [STORAGE_KEY]: providers });
+Skip to content
+jr-ai-sidebar
+Repository navigation
+Code
+Issues
+Pull requests
+jr-ai-sidebar/js
+/sidepanel.js
+builderio-bot
+builderio-bot
+24 minutes ago
+513 lines (441 loc) · 15.3 KB
+
+Code
+
+Blame
 // ============================================================
 // AI Chat Sidebar – Main Logic
 // ============================================================
@@ -511,3 +537,4 @@ function escapeHtml(str) {
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 }
+ 

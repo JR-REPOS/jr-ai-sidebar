@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Remix AI Chat Sidebar",
+  "version": "1.0.0",
+  "description": "An elegant, multi-model AI assistant workspace featuring a live chat panel, customizable model providers, and focused programming directly in your Chrome sidebar.",
+  "permissions": [
+    "sidePanel",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  "action": {
+    "default_title": "Open AI Chat Sidebar",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

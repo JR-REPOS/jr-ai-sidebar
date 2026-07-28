@@ -1,0 +1,10 @@
+{
+  "name": "Remix AI Chat Sidebar",
+  "description": "Side-panel AI chat application supporting multi-model chat, code mode, multi-provider broadcasting, and side-by-side response comparison.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

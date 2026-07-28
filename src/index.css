@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+.font-space-mono {
+  font-family: 'Space Mono', monospace;
+}
+
+/* Tactile Neo-Brutalist Utilities */
+.bg-tactile-pattern {
+  background-color: #f2f1ef;
+  background-image: radial-gradient(#1a1a1a 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.dark .bg-tactile-pattern {
+  background-color: #09090b;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.15) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom Color Themes */
+.theme-obsidian {
+  background-color: #050505;
+  color-scheme: dark;
+}
+
+.theme-cyber {
+  background-color: #070913;
+  color-scheme: dark;
+}
+
+.theme-slate {
+  background-color: #0f172a;
+  color-scheme: dark;
+}
+
+.theme-charcoal {
+  background-color: #09090b;
+  color-scheme: dark;
+}
+
+/* Animations */
+@keyframes slideUpAndFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-message-appear {
+  animation: slideUpAndFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.shadow-tactile {
+  box-shadow: 4px 4px 0 #1a1a1a;
+}
+
+.shadow-tactile-lg {
+  box-shadow: 6px 6px 0 #1a1a1a;
+}
+
+.shadow-tactile-indigo {
+  box-shadow: 6px 6px 0 #312e81;
+}
+
+.shadow-tactile-sm {
+  box-shadow: 2px 2px 0 #1a1a1a;
+}
+
+.dark .shadow-tactile {
+  box-shadow: 4px 4px 0 #27272a;
+}
+
+.dark .shadow-tactile-lg {
+  box-shadow: 6px 6px 0 #27272a;
+}
+
+.dark .shadow-tactile-indigo {
+  box-shadow: 6px 6px 0 #4338ca;
+}
+
+@layer utilities {
+  /* Custom thin dark scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: rgba(24, 24, 27, 0.5);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(63, 63, 70, 0.6);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(82, 82, 91, 0.9);
+  }
+}
+
+/* Prism Syntax Highlighting Custom Overrides */
+code[class*="language-"],
+pre[class*="language-"] {
+  background: transparent !important;
+  text-shadow: none !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+}
+
+/* Focus Mode CSS Customizations */
+div#root:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) {
+  background-color: #3e3c3c !important;
+}
+
+div#root:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > main:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > h3:nth-of-type(1) {
+  border: 1px solid #0e0e10 !important;
+  border-color: #0e0e10 !important;
+}
+
+div#root:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > div:nth-of-type(2) {
+  border: 2px solid #6366f1 !important;
+  border-color: #6366f1 !important;
+  background-color: #09090b !important;
+}
+
